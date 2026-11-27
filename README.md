@@ -134,7 +134,7 @@ A short workflow demonstration is available in the LinkedIn post.
 
 
 
-<!-- Add the LinkedIn post URL here before publishing the final README. -->
+[Watch the 2-minute workflow demo on LinkedIn](https://lnkd.in/p/d3RpzqVx)
 
 
 
