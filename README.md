@@ -136,6 +136,12 @@ A short workflow demonstration is available in the LinkedIn post.
 
 [Watch the 2-minute workflow demo on LinkedIn](https://lnkd.in/p/d3RpzqVx)
 
+## ⚠️ Engineering Challenge: API Rate Limiting (429 Errors)
+
+During the initial testing phase, the Attacker Agent triggered Gemini's free-tier rate limit (`429 Too Many Requests`) after 14 rounds. This is a classic defensive mechanism against automated Brute-force attacks.
+
+**Solution:** I implemented a Throttling mechanism by adding `Wait` nodes (10 seconds) between the Attacker's prompts and the Target's responses. This successfully bypassed the rate limit and simulated a more realistic, human-like attack pattern.
+
 
 
 \## Running the Workflow
